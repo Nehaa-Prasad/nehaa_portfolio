@@ -6,6 +6,7 @@ export interface Profile {
   email: string;
   linkedin: string;
   github: string;
+  portfolioUrl: string;
   resumePath: string;
   resumeTitle: string;
   targetRoles: string[];
@@ -21,6 +22,7 @@ export const profileData: Profile = {
   email: "nehaaprasad786@gmail.com",
   linkedin: "https://linkedin.com/in/nehaa-s-prasad-339406243",
   github: "https://github.com/Nehaa-Prasad",
+  portfolioUrl: "https://nehaa-portfolio-theta.vercel.app/",
   resumePath: "/resume.pdf",
   resumeTitle: "Software Engineer Resume",
   targetRoles: [

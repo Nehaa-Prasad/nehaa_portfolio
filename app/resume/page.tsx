@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { profileData } from '@/data/profile';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
-import { ArrowLeft, Download, FileText, ExternalLink } from 'lucide-react';
+import { ArrowLeft, Download, ExternalLink } from 'lucide-react';
 
 export const metadata = {
   title: 'Resume | Nehaa S Prasad',
@@ -65,12 +65,6 @@ export default function ResumePage() {
               className="w-full h-full border-none"
               title="Nehaa S Prasad Resume PDF"
             />
-          </div>
-
-          {/* Information Note */}
-          <div className="p-4 rounded-xl bg-neutral-50 dark:bg-neutral-900/80 border border-neutral-200 dark:border-neutral-800 text-xs font-mono text-neutral-500 dark:text-neutral-400 flex items-center justify-between">
-            <span>Resume location: <code className="text-cyan-600 dark:text-cyan-400 font-semibold">/public/resume.pdf</code></span>
-            <span>File format: PDF</span>
           </div>
 
         </div>

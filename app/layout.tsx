@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description:
       'Information Science Engineering graduate specializing in backend development, REST APIs, database applications, and full-stack web development.',
     type: 'website',
-    url: 'https://nehaa-prasad.vercel.app',
+    url: 'https://nehaa-portfolio-theta.vercel.app/',
   },
   icons: {
     icon: '/favicon.ico',
