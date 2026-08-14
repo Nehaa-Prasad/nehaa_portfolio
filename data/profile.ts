@@ -23,7 +23,7 @@ export const profileData: Profile = {
   linkedin: "https://linkedin.com/in/nehaa-s-prasad-339406243",
   github: "https://github.com/Nehaa-Prasad",
   portfolioUrl: "https://nehaa-portfolio-theta.vercel.app/",
-  resumePath: "/resume.pdf",
+  resumePath: "/Nehaa_S_Prasad_Resume.pdf",
   resumeTitle: "Software Engineer Resume",
   targetRoles: [
     "Software Developer",
